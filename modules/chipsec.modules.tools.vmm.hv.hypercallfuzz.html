@@ -53,7 +53,7 @@
 <span id="chipsec-modules-tools-vmm-hv-hypercallfuzz-module"></span><h1>chipsec.modules.tools.vmm.hv.hypercallfuzz module<a class="headerlink" href="#module-chipsec.modules.tools.vmm.hv.hypercallfuzz" title="Link to this heading">¶</a></h1>
 <p>Hyper-V hypercall fuzzer</p>
 <dl>
-<dt>Usage:</dt><dd><p><code class="docutils literal notranslate"><span class="pre">chipsec_main.py</span> <span class="pre">-i</span> <span class="pre">-m</span> <span class="pre">tools.vmm.hv.hypercall</span> <span class="pre">-a</span> <span class="pre">&lt;mode&gt;[,&lt;vector&gt;,&lt;iterations&gt;]</span> <span class="pre">-l</span> <span class="pre">log.txt</span></code></p>
+<dt>Usage:</dt><dd><p><code class="docutils literal notranslate"><span class="pre">chipsec_main.py</span> <span class="pre">-i</span> <span class="pre">-m</span> <span class="pre">tools.vmm.hv.hypercallfuzz</span> <span class="pre">-a</span> <span class="pre">&lt;mode&gt;[,&lt;vector&gt;,&lt;iterations&gt;]</span> <span class="pre">-l</span> <span class="pre">log.txt</span></code></p>
 <blockquote>
 <div><ul>
 <li><p><code class="docutils literal notranslate"><span class="pre">mode</span></code>                  fuzzing mode</p>
@@ -70,6 +70,11 @@
 <li><p><code class="docutils literal notranslate"><span class="pre">iterations</span></code>            number of hypercall iterations</p></li>
 </ul>
 </div></blockquote>
+</dd>
+<dt>Examples:</dt><dd><div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">chipsec_main</span><span class="o">.</span><span class="n">py</span> <span class="o">-</span><span class="n">i</span> <span class="o">-</span><span class="n">m</span> <span class="n">tools</span><span class="o">.</span><span class="n">vmm</span><span class="o">.</span><span class="n">hv</span><span class="o">.</span><span class="n">hypercallfuzz</span> <span class="o">-</span><span class="n">a</span> <span class="n">params</span><span class="o">-</span><span class="n">info</span> <span class="o">-</span><span class="n">l</span> <span class="n">log</span><span class="o">.</span><span class="n">txt</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chipsec_main</span><span class="o">.</span><span class="n">py</span> <span class="o">-</span><span class="n">i</span> <span class="o">-</span><span class="n">m</span> <span class="n">tools</span><span class="o">.</span><span class="n">vmm</span><span class="o">.</span><span class="n">hv</span><span class="o">.</span><span class="n">hypercallfuzz</span> <span class="o">-</span><span class="n">a</span> <span class="n">status</span><span class="o">-</span><span class="n">fuzzing</span> <span class="o">-</span><span class="n">l</span> <span class="n">log</span><span class="o">.</span><span class="n">txt</span>
+</pre></div>
+</div>
 </dd>
 </dl>
 <p>Note: the fuzzer is incompatible with native VMBus driver (<code class="docutils literal notranslate"><span class="pre">vmbus.sys</span></code>). To use it, remove <code class="docutils literal notranslate"><span class="pre">vmbus.sys</span></code></p>
@@ -178,7 +183,7 @@
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-      Last updated on Nov 06, 2026.
+      Last updated on Dec 11, 2026.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
     </div>
   </body>
