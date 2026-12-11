@@ -71,16 +71,17 @@ This CHIPSEC module simply reads the register and checks that SMM_CODE_CHK_EN is
 </pre></div>
 </div>
 </dd>
-<dt>Registers used:</dt><dd><ul class="simple">
-<li><p>SMM_FEATURE_CONTROL.LOCK</p></li>
-<li><p>SMM_FEATURE_CONTROL.SMM_CODE_CHK_EN</p></li>
+<dt>Controls used:</dt><dd><ul class="simple">
+<li><p>SmmCodeChkEn (SMM_FEATURE_CONTROL.SMM_CODE_CHK_EN)</p></li>
+<li><p>SmmFeatureControlLock (SMM_FEATURE_CONTROL.LOCK)</p></li>
 </ul>
 </dd>
 </dl>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <ul class="simple">
-<li><p>SMM_FEATURE_CONTROL may not be defined or readable on all platforms.</p></li>
+<li><p>The backing register may be the SMM_FEATURE_CONTROL MSR or an uncore CSR depending on the platform.</p></li>
+<li><p>These controls may not be defined or readable on all platforms.</p></li>
 </ul>
 </div>
 </section>
@@ -186,7 +187,7 @@ This CHIPSEC module simply reads the register and checks that SMM_CODE_CHK_EN is
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-      Last updated on Nov 06, 2026.
+      Last updated on Dec 11, 2026.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
     </div>
   </body>
